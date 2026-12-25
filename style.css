@@ -2,12 +2,12 @@
 body{font-family:Georgia,serif;background:#fff5f7;color:#4a1a2a;line-height:1.7}
 
 /* ===== Menu utama semua halaman ===== */
-.kepala-utama{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#fff0f5;padding:10px 14px;margin:10px;border-radius:16px}
-.logo-oma{display:flex;align-items:center;gap:9px;text-decoration:none;color:#7A2434;font-weight:bold;font-size:18px;white-space:nowrap}
-.logo-oma img{width:44px;height:44px;border-radius:50%;object-fit:cover;display:block;flex:none}
-.menu-utama{display:flex;gap:14px;white-space:nowrap}
-.menu-utama a{color:#d63384;text-decoration:none;font-weight:bold;font-size:15px}
-.menu-utama a.active{color:#7A2434;border-bottom:2px solid #d63384;padding-bottom:2px}
+.kepala-utama{display:flex;align-items:center;justify-content:space-between;gap:10px;background:#7A2434;padding:10px 16px;position:sticky;top:0;z-index:10}
+.logo-oma{display:flex;align-items:center;gap:8px;text-decoration:none;color:white;font-weight:bold;font-size:18px;white-space:nowrap}
+.logo-oma img{width:40px;height:40px;border-radius:50%;object-fit:cover;display:block;flex:none}
+.menu-utama{display:flex;gap:16px;white-space:nowrap}
+.menu-utama a{color:white;text-decoration:none;font-size:15px}
+.menu-utama a.active{font-weight:bold;border-bottom:2px solid #F9C5D5;padding-bottom:2px}
 
 /* ===== Beranda ===== */
 .atas{background:#7A2434;color:white;padding:45px 20px 130px;text-align:center;border-radius:0 0 40px 40px}
@@ -23,22 +23,4 @@ h2{color:#7b1e3b;font-size:26px;margin:35px 0 10px}
 .jadwal{list-style:none}
 .jadwal li{background:#fff0f3;padding:14px 16px;border-radius:14px;margin:8px 0}
 .jadwal span{font-size:20px;margin-right:8px}
-.quote{background:#7b1e3b;color:white;padding:25px;border-radius:20px;text-align:center;font-style:italic;font-size:20px;margin:30px 0}
-.tag{display:inline-block;background:#ffe1e8;color:#7b1e3b;padding:7px 14px;border-radius:30px;margin:4px;font-size:14px}
-.tombol{display:block;text-align:center;background:#7b1e3b;color:white;text-decoration:none;padding:15px;border-radius:30px;font-weight:bold;margin-top:20px}
-.kaki{text-align:center;padding:20px;color:#ffffff;background:#7A2434}
-
-/* ===== Galeri ===== */
-body.halaman-galeri{font-family:'Segoe UI',sans-serif;background:#FDECF1;color:#4A1020}
-.judul-galeri{text-align:center;padding:40px 20px 10px}
-.judul-galeri h1{font-size:32px;color:#7A1E2B}
-.judul-galeri p{color:#9A4A5E;margin-top:8px}
-.grid-foto{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px;padding:22px;max-width:900px;margin:auto}
-.kartu-foto{background:white;border-radius:16px;overflow:hidden;box-shadow:0 4px 14px rgba(122,30,43,.12);border:1.5px solid #F9C5D5}
-.kartu-foto img{width:100%;height:200px;object-fit:cover;display:block;background:#F9C5D5}
-.kartu-foto p{padding:10px 12px;font-size:13px;text-align:center;color:#7A1E2B;font-weight:600}
-.kaki-galeri{background:#7A1E2B;color:#FDECF1;text-align:center;padding:16px;font-size:13px}
-
-/* ===== HP kecil ===== */
-@media(max-width:500px){.atas h1{font-size:32px}}
-@media(max-width:420px){.logo-oma span{display:none}.menu-utama{gap:12px}.menu-utama a{font-size:14px}}
+.quote{background:#7b1e3b;color:white;padding:

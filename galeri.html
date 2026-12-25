@@ -5,56 +5,34 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Galeri - Oma Neng</title>
 <meta name="description" content="Galeri kenangan Oma Neng, kumpulan foto-foto senang-senang.">
-<link rel="canonical" href="https://omaneng.vercel.app/galeri.html" />
-<link rel="icon" type="image/jpeg" href="/buneng.jpg" />
-<style>
-  *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif}
-  body{background:#FDECF1;color:#4A1020}
-  header{background:#7A1E2B;color:white;padding:18px 20px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0}
-  header a{color:white;text-decoration:none;font-weight:bold}
-  nav a{margin-left:16px;font-size:14px}
-  nav a.active{border-bottom:2px solid #F9C5D5;padding-bottom:2px}
-  .hero{text-align:center;padding:40px 20px 10px}
-  .hero h1{font-size:32px;color:#7A1E2B}
-  .hero p{color:#9A4A5E;margin-top:8px}
-  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px;padding:22px;max-width:900px;margin:auto}
-  .card{background:white;border-radius:16px;overflow:hidden;box-shadow:0 4px 14px rgba(122,30,43,.12);border:1.5px solid #F9C5D5}
-  .card img{width:100%;height:170px;object-fit:cover;display:block;background:#F9C5D5}
-  .card p{padding:10px 12px;font-size:13px;text-align:center;color:#7A1E2B;font-weight:600}
-  .note{text-align:center;font-size:13px;color:#9A4A5E;padding:0 20px 30px}
-  footer{background:#7A1E2B;color:#FDECF1;text-align:center;padding:16px;font-size:13px}
- .card img {
-  width: 100%;
-  height: 200px;
-  object-fit: cover;
-}
-</style>
+<link rel="canonical" href="https://omaneng.vercel.app/galeri.html">
+<link rel="icon" type="image/jpeg" href="/logo-oma-neng.jpg">
+<link rel="stylesheet" href="style.css">
 </head>
-<body>
-<header>
-  <a href="/">🌸 Oma Neng</a>
-  <nav>
-    <a href="/">Beranda</a>
-    <a href="/galeri.html" class="active">Galeri</a>
-    <a href="/kata-nenek.html">Kata Nenek</a>
+<body class="halaman-galeri">
+<header class="kepala-utama">
+  <a class="logo-oma" href="index.html"><img src="logo-oma-neng.jpg" alt="Logo Oma Neng">Oma Neng</a>
+  <nav class="menu-utama">
+    <a href="index.html">Beranda</a>
+    <a href="galeri.html" class="active">Galeri</a>
+    <a href="kata-nenek.html">Kata Nenek</a>
   </nav>
 </header>
 
-<div class="hero">
-  <h1>Galeri Oma Neng | Mengenang Masa Lalu Lewat Foto 📸</h1>
+<div class="judul-galeri">
+  <h1>Galeri Oma Neng | Mengenang Masa Lalu Lewat Foto</h1>
   <p>Kumpulan momen senang-senang, yang penting happy.</p>
 </div>
 
-<div class="grid">
-  <div class="card"><img src="buneng.jpg" alt="Bu Neng"><p>Bu Neng</p></div>
-  <div class="card"><img src="oma-neng-theexplorer.jpg" alt="Oma Neng"><p>Bergaya</p></div>
-  <div class="card"><img src="oma-landscape.jpg" alt="Memory"><p>Belajar</p></div>
-  <div class="card"><img src="ancol-me.jpg" alt="Jalan yuk"><p>Apa Saja</p></div>
-  <div class="card"><img src="darda-shalu.jpg" alt="Pemadam Kebakaran"><p>Cucuku</p></div>
-  <div class="card"><img src="teman-ku.jpg" alt="Main Bareng"><p>Temanku</p></div>
+<div class="grid-foto">
+  <div class="kartu-foto"><img src="buneng.jpg" alt="Bu Neng"><p>Bu Neng</p></div>
+  <div class="kartu-foto"><img src="oma-neng-theexplorer.jpg" alt="Oma Neng"><p>Bergaya</p></div>
+  <div class="kartu-foto"><img src="oma-landscape.jpg" alt="Memory"><p>Belajar</p></div>
+  <div class="kartu-foto"><img src="ancol-me.jpg" alt="Jalan yuk"><p>Apa Saja</p></div>
+  <div class="kartu-foto"><img src="darda-shalu.jpg" alt="Pemadam Kebakaran"><p>Cucuku</p></div>
+  <div class="kartu-foto"><img src="teman-ku.jpg" alt="Main Bareng"><p>Temanku</p></div>
 </div>
 
-
-<footer>© Oma Neng - Dibuat dengan sayang 💖</footer>
+<footer class="kaki-galeri">© Oma Neng - Dibuat dengan sayang 💖</footer>
 </body>
-  </html>
+</html>

@@ -52,4 +52,4 @@ body.halaman-galeri{font-family:'Segoe UI',sans-serif;background:#FDECF1;color:#
 /* ===== HP kecil ===== */
 @media(max-width:600px){.judul-kata h1{font-size:28px}.judul-kata p{font-size:15px}}
 @media(max-width:500px){.atas h1{font-size:32px}}
-@media(max-width:480px){.kepala-utama{padding:8px 10px}.logo-oma{font-size:15px;gap:6px}.logo-oma img{width:34px;height:34px}.menu-utama{gap:11px}.menu-utama a{font-size:13px}}
+@media(max-width:480px){.kepala-utama{padding:8px}.logo-oma{font-size:14px;gap:5px}.logo-oma img{width:32px;height:32px}.menu-utama{gap:9px}.menu-utama a{font-size:12px}}

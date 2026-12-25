@@ -10,7 +10,7 @@ body{font-family:Georgia,serif;background:#fff5f7;color:#4a1a2a;line-height:1.7}
 .menu-utama a.active{font-weight:bold;border-bottom:2px solid #F9C5D5;padding-bottom:2px}
 
 /* ===== Beranda ===== */
-.atas{background:#7A2434;color:white;padding:26px 20px 95px;text-align:center;border-radius:0 0 40px 40px;border-top:2px solid #e88aa0}
+.atas{background:#7A2434;color:white;padding:26px 20px 95px;text-align:center;border-radius:0 0 40px 40px;border-top:2px solid #fff5f7}
 .atas small{letter-spacing:3px;text-transform:uppercase;opacity:.9;font-size:13px}
 .atas h1{font-size:30px;margin:8px 0 5px;line-height:1.25}
 .atas h1{font-size:42px;margin:10px 0 5px}
